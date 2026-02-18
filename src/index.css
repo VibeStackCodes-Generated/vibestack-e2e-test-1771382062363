@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: oklch(1 0 0);
+  --color-foreground: oklch(0.140 0 0);
+  --color-card: oklch(1 0 0);
+  --color-card-foreground: oklch(0.140 0 0);
+  --color-popover: oklch(1 0 0);
+  --color-popover-foreground: oklch(0.140 0 0);
+  --color-primary: oklch(0.5413 0.2467 293.01);
+  --color-primary-foreground: oklch(0.9800 0.0000 0.00);
+  --color-secondary: oklch(0.9650 0.0250 293.01);
+  --color-secondary-foreground: oklch(0.2100 0.0000 0.00);
+  --color-muted: oklch(0.9650 0.0150 293.01);
+  --color-muted-foreground: oklch(0.5000 0.0200 293.01);
+  --color-accent: oklch(0.9550 0.0350 293.01);
+  --color-accent-foreground: oklch(0.2000 0.0000 0.00);
+  --color-destructive: oklch(0.577 0.245 27.325);
+  --color-destructive-foreground: oklch(0.985 0 0);
+  --color-border: oklch(0.9180 0.0120 293.01);
+  --color-input: oklch(0.9180 0.0120 293.01);
+  --color-ring: oklch(0.5413 0.1603 293.01);
+  --radius: 0.5rem;
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-background: oklch(0.0850 0.0120 293.01);
+  --color-foreground: oklch(0.9600 0.0000 0.00);
+  --color-card: oklch(0.1150 0.0120 293.01);
+  --color-card-foreground: oklch(0.9600 0.0000 0.00);
+  --color-popover: oklch(0.1150 0.0120 293.01);
+  --color-popover-foreground: oklch(0.9600 0.0000 0.00);
+  --color-primary: oklch(0.6413 0.2467 293.01);
+  --color-primary-foreground: oklch(0.10 0 0);
+  --color-secondary: oklch(0.1800 0.0150 293.01);
+  --color-secondary-foreground: oklch(0.9600 0.0000 0.00);
+  --color-muted: oklch(0.1800 0.0150 293.01);
+  --color-muted-foreground: oklch(0.5800 0.0180 293.01);
+  --color-accent: oklch(0.1800 0.0150 293.01);
+  --color-accent-foreground: oklch(0.9600 0.0000 0.00);
+  --color-destructive: oklch(0.704 0.191 22.216);
+  --color-border: oklch(0.2200 0.0150 293.01);
+  --color-input: oklch(0.2200 0.0150 293.01);
+  --color-ring: oklch(0.5413 0.1603 293.01);
+}
+
+/* Smooth transitions for all interactive elements */
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-feature-settings: "cv11", "ss01";
+  font-variation-settings: "opsz" 32;
+}
